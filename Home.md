@@ -5,5 +5,8 @@ Edited as of July 20, 2021 by SeleniumSoul
 ***
 
 ### What is DREditor?
-DREditor is a game framework in Unity that is used to create visual novel-type games. Specifically, **Danganronpa** fangames.  
+DREditor is a game framework in the Unity Engine that is used to create visual novel-type games. Specifically, **Danganronpa** fangames.  
 But please note, while this project is named "DREditor," **this isn't a tool to edit official Danganronpa games!**
+
+### Is this free to use?
+Yes, as of now, DREditor is under the license of [Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
