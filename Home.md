@@ -1,6 +1,6 @@
 # Welcome to the DREditor Wiki!
 
-Edited as of July 20, 2021 by SeleniumSoul
+Edited as of October 4, 2021 by SeleniumSoul
 
 ***
 
